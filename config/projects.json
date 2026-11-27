@@ -1,0 +1,61 @@
+{
+  "baseDir": "..",
+  "projects": [
+    {
+      "name": "f1",
+      "path": "F1",
+      "remote": "supat9/f1-ticket-hub",
+      "stack": "Go backend + Next.js frontend + PostgreSQL + MCP",
+      "check": "npm --prefix frontend run lint; if ($LASTEXITCODE -eq 0) { go -C backend test ./... }",
+      "push": true
+    },
+    {
+      "name": "stock-tracker",
+      "path": "stock-tracker",
+      "remote": "supat9/portfolio-app",
+      "stack": "Next.js + Supabase",
+      "check": "npm run typecheck; if ($LASTEXITCODE -eq 0) { npm run lint }",
+      "push": true
+    },
+    {
+      "name": "supat-portfolio",
+      "path": "supat-portfolio",
+      "remote": "supat9/supat.yad",
+      "stack": "Next.js",
+      "check": "npm run lint",
+      "push": true
+    },
+    {
+      "name": "equipment-frontend",
+      "path": "equipment-borrow-repair-frontend",
+      "remote": "supat9/equipment-borrow-repair-frontend",
+      "stack": "Next.js",
+      "check": "npm run lint",
+      "push": true
+    },
+    {
+      "name": "equipment-backend",
+      "path": "equipment-borrow-repair/backend",
+      "remote": "supat9/backend",
+      "stack": "Node.js (main.js)",
+      "check": null,
+      "push": true
+    },
+    {
+      "name": "bully-bike",
+      "path": "bully-bike",
+      "remote": "dlogtech/SmartPlaning--FrontEnd",
+      "stack": "Next.js",
+      "check": "npm run lint",
+      "push": false
+    },
+    {
+      "name": "special-problem-fe",
+      "path": "equipment-borrow-repair/special-problem-fe",
+      "remote": "WhoaWicked/special-problem-fe",
+      "stack": "Next.js",
+      "check": "npm run lint",
+      "push": false
+    }
+  ]
+}

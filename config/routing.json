@@ -1,0 +1,28 @@
+{
+  "maxReviewRounds": 2,
+  "engines": {
+    "claude": {
+      "defaultModel": "sonnet",
+      "allowedTools": [
+        "Bash(npm *)",
+        "Bash(npx *)",
+        "Bash(go *)",
+        "Bash(git status*)",
+        "Bash(git diff*)",
+        "Bash(git log*)"
+      ]
+    },
+    "codex": {
+      "defaultModel": null
+    }
+  },
+  "routes": {
+    "architecture": { "engine": "claude", "model": "opus" },
+    "debug":        { "engine": "claude", "model": "opus" },
+    "feature":      { "engine": "codex",  "model": null },
+    "backend":      { "engine": "codex",  "model": null },
+    "ui":           { "engine": "claude", "model": "sonnet" },
+    "chore":        { "engine": "claude", "model": "haiku" },
+    "default":      { "engine": "codex",  "model": null }
+  }
+}
